@@ -2,7 +2,7 @@
 
 ## Description
 
-Ce projet implémente un réseau de neurones convolutif (CNN) capable de classifier des images de chiens et de chats. Il est réalisé sur **Google Colab** avec GPU T4 et le dataset stocké sur **Google Drive**.
+Ce projet implémente un réseau de neurones convolutif (CNN) capable de classifier des images de chiens et de chats. 
 
 ---
 
@@ -22,7 +22,6 @@ TP2_CNN/
     └── cat_or_dog_3.jpg
 ```
 
-> Le notebook `CNN_ReconnaissanceImage.ipynb` est le seul fichier du projet, hébergé sur Google Colab et connecté au dataset via Google Drive.
 
 ---
 
